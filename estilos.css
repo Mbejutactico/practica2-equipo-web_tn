@@ -48,3 +48,10 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
+
+#novedades article {
+  margin-bottom: 12px;
+  padding: 10px;
+  border-left: 3px solid #168C8C;
+  background: #F4F6F7;
+}
