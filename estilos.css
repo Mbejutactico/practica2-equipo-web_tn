@@ -30,3 +30,11 @@ header {
 #servicios li {
   margin-bottom: 8px;
 }
+
+footer {
+  margin-top: 30px;
+  padding-top: 12px;
+  border-top: 1px solid #CFD8DC;
+  font-size: 0.9em;
+  color: #546E7A;
+}
